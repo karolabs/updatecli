@@ -129,7 +129,7 @@ jobs:
         # https://github.com/karolabs/updatecli/pkgs/container/updatecli%2Fimages
         run: |
           updatecli pipeline apply \
-            ghcr.io/karolabs/updatecli/images:0.4.0 \
+            ghcr.io/karolabs/updatecli/images:0.5.0 \
             --values updatecli/values.d/images/${UPDATECLI_IMAGE_NAME}.yml \
             --clean-git-branches=true
         env:
