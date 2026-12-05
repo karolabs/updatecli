@@ -96,7 +96,7 @@ jobs:
 
     steps:
       - name: Install Updatecli # https://github.com/updatecli/updatecli-action
-        uses: updatecli/updatecli-action@93ae2608256484ef8598e902aa675bbc9e278e4e # v3.10.0
+        uses: updatecli/updatecli-action@61b386bb42dc7da99f679617a8139e0f167172df # v3.13.0
         id: install-updatecli
         background: true
 
